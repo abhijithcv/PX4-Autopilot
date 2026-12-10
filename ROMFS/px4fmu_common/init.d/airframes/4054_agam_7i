@@ -1,0 +1,47 @@
+#!/bin/sh
+#
+# @name Agam 7i
+#
+# @type Quadrotor x
+# @class Copter
+#
+# @maintainer Abhijith CV <abhijith@agamrobotics.com>
+#
+# @board px4_fmu-v2 exclude
+# @board bitcraze_crazyflie exclude
+#
+
+. ${R}etc/init.d/rc.mc_defaults
+
+param set-default BAT1_N_CELLS 4
+
+# Autotuned on 4S
+param set-default MC_ROLLRATE_P 0.134
+param set-default MC_ROLLRATE_I 0.183
+param set-default MC_ROLLRATE_D 0.005
+param set-default MC_PITCHRATE_P 0.157
+param set-default MC_PITCHRATE_I 0.215
+param set-default MC_PITCHRATE_D 0.0052
+param set-default MC_YAWRATE_P 0.146
+param set-default MC_YAWRATE_I 0.161
+param set-default MC_YAWRATE_D 0.0028
+param set-default MC_ROLL_P 6.5
+param set-default MC_PITCH_P 6.1
+param set-default MC_YAW_P 6.5
+
+param set-default MPC_THR_HOVER 0.6
+
+# Motor spacing 280mm side to side, 230mm front to back
+param set-default CA_ROTOR_COUNT 4
+param set-default CA_ROTOR0_PX 0.115
+param set-default CA_ROTOR0_PY 0.14
+param set-default CA_ROTOR0_KM 0.05
+param set-default CA_ROTOR1_PX -0.115
+param set-default CA_ROTOR1_PY -0.14
+param set-default CA_ROTOR1_KM 0.05
+param set-default CA_ROTOR2_PX 0.115
+param set-default CA_ROTOR2_PY -0.14
+param set-default CA_ROTOR2_KM -0.05
+param set-default CA_ROTOR3_PX -0.115
+param set-default CA_ROTOR3_PY 0.14
+param set-default CA_ROTOR3_KM -0.05

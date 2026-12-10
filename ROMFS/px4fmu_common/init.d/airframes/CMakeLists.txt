@@ -72,6 +72,7 @@ if(CONFIG_MODULES_MC_RATE_CONTROL)
 		4050_generic_250
 		4052_holybro_qav250
 		4053_holybro_kopis2
+		4054_agam_7i
 		4061_atl_mantis_edu
 		4071_ifo
 		4073_ifo-s
